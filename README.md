@@ -1,10 +1,10 @@
 # Typefast
 
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-D94841?logo=kofi&logoColor=white&style=flat)](https://ko-fi.com/H7K020C473)
+
 Fast, focused typing practice for speed and accuracy.
 
 Live site: https://typefast-swart.vercel.app
-
-GitHub: https://github.com/dh1011/typefast
 
 ## Run Locally
 
