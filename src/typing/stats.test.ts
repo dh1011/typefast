@@ -82,14 +82,13 @@ describe("typing stats", () => {
           sentenceDifficulty: "hard",
           sentenceLength: "short",
         },
-        sentence: { id: 7, source: "Example", length: "short", difficulty: "hard" },
+        sentence: { id: 7, length: "short", difficulty: "hard" },
       }),
       2000,
     );
 
     expect(result.modeLabel).toBe("short sentence · hard");
     expect(result.sentenceId).toBe(7);
-    expect(result.sentenceSource).toBe("Example");
     expect(result.sentenceLength).toBe("short");
     expect(result.sentenceDifficulty).toBe("hard");
   });

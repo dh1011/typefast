@@ -9,7 +9,6 @@ type Props = {
 
 export function Results({ result, onRestart }: Props) {
   const difficulty = result.sentenceDifficulty ?? result.quoteDifficulty;
-  const source = result.sentenceSource ?? result.quoteSource;
 
   return (
     <section className="results" aria-label="Result">
@@ -44,12 +43,6 @@ export function Results({ result, onRestart }: Props) {
         <div className="resultMetric">
           <span>difficulty</span>
           <strong>{difficulty}</strong>
-        </div>
-      ) : null}
-      {source ? (
-        <div className="resultMetric sentenceSource">
-          <span>source</span>
-          <strong>{source}</strong>
         </div>
       ) : null}
       {!result.valid ? <div className="invalidNotice">too short to save</div> : null}

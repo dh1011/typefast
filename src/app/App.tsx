@@ -118,7 +118,7 @@ export function App() {
       <header className="topBar">
         <div>
           <div className="brand">typefast</div>
-          <div className="subtitle">local typing speed test</div>
+          <div className="subtitle">Fast, focused typing practice</div>
         </div>
         <button className="iconButton" type="button" onClick={() => reset()} aria-label="Restart test">
           <RotateCcw size={18} />

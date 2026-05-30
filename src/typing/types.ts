@@ -15,7 +15,6 @@ export type TestConfig = {
 
 export type SentenceMeta = {
   id: number;
-  source: string;
   length: Exclude<SentenceLength, "all">;
   difficulty: SentenceDifficulty;
 };
@@ -65,7 +64,6 @@ export type TypingResult = {
   mode: TestMode;
   modeLabel: string;
   sentenceId?: number;
-  sentenceSource?: string;
   sentenceLength?: Exclude<SentenceLength, "all">;
   sentenceDifficulty?: SentenceDifficulty;
   quoteId?: number;

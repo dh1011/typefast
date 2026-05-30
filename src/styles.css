@@ -350,15 +350,6 @@ button {
   font-size: 34px;
 }
 
-.sentenceSource {
-  grid-column: span 2;
-}
-
-.sentenceSource strong {
-  font-size: 18px;
-  line-height: 1.25;
-}
-
 .invalidNotice {
   color: var(--bad);
   display: flex;

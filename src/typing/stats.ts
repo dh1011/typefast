@@ -136,7 +136,6 @@ export function calculateResult(state: TypingState, now: number): TypingResult {
     mode: state.config.mode,
     modeLabel: getModeLabel(state.config),
     sentenceId: state.sentence?.id,
-    sentenceSource: state.sentence?.source,
     sentenceLength: state.sentence?.length,
     sentenceDifficulty: state.sentence?.difficulty,
     createdAt: Date.now(),

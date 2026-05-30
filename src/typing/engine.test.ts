@@ -23,7 +23,7 @@ function withWords(words: string[], nextConfig: TestConfig = config): TypingStat
     targetWords: words,
     sentence:
       nextConfig.mode === "sentence"
-        ? { id: 1, source: "Test", length: "short", difficulty: nextConfig.sentenceDifficulty }
+        ? { id: 1, length: "short", difficulty: nextConfig.sentenceDifficulty }
         : null,
   };
 }
