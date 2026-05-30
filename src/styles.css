@@ -60,6 +60,7 @@ button {
 }
 
 .iconButton,
+.githubLink,
 .restartButton,
 .resultRestart {
   border: 1px solid var(--border);
@@ -74,8 +75,30 @@ button {
   cursor: pointer;
 }
 
+.topActions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
 .iconButton {
   width: 42px;
+}
+
+.githubLink {
+  min-height: 40px;
+  padding: 0 12px;
+  color: var(--text);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.githubLink:hover,
+.iconButton:hover,
+.restartButton:hover,
+.resultRestart:hover {
+  border-color: var(--accent);
 }
 
 .configBar {
@@ -404,6 +427,24 @@ button {
   .appShell {
     width: min(100vw - 20px, 1040px);
     padding: 20px 0;
+  }
+
+  .topBar {
+    align-items: flex-start;
+  }
+
+  .topActions {
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+
+  .githubLink span {
+    display: none;
+  }
+
+  .githubLink {
+    width: 42px;
+    padding: 0;
   }
 
   .segment,

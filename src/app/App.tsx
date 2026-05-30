@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { RotateCcw } from "lucide-react";
+import { Github, RotateCcw } from "lucide-react";
 import { deleteCharacter, insertCharacter, restartTest, tick } from "../typing/engine";
 import { calculateLiveWpm, getElapsedSeconds } from "../typing/stats";
 import { defaultConfig, type TestConfig, type TypingResult, type TypingState } from "../typing/types";
@@ -120,9 +120,21 @@ export function App() {
           <div className="brand">typefast</div>
           <div className="subtitle">Fast, focused typing practice</div>
         </div>
-        <button className="iconButton" type="button" onClick={() => reset()} aria-label="Restart test">
-          <RotateCcw size={18} />
-        </button>
+        <div className="topActions">
+          <a
+            className="githubLink"
+            href="https://github.com/dh1011/typefast"
+            target="_blank"
+            rel="noreferrer"
+            aria-label="Open dh1011/typefast on GitHub"
+          >
+            <Github size={18} />
+            <span>dh1011/typefast</span>
+          </a>
+          <button className="iconButton" type="button" onClick={() => reset()} aria-label="Restart test">
+            <RotateCcw size={18} />
+          </button>
+        </div>
       </header>
 
       <ConfigBar config={config} onChange={updateConfig} disabled={state.status === "active"} />

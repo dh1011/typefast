@@ -4,6 +4,8 @@ Fast, focused typing practice for speed and accuracy.
 
 Live site: https://typefast-swart.vercel.app
 
+GitHub: https://github.com/dh1011/typefast
+
 ## Run Locally
 
 ```sh
